@@ -1,6 +1,8 @@
 # Daily Solana Research Formula
 
 [![make.fun bounty](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![rank](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/alpha-hit/solana-research-formula-v2/rank.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![reward](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/alpha-hit/solana-research-formula-v2/reward.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-the-daily-solana-research-formula-6210d10f)
 
 A one-line daily research formula for Solana: five factors, each scored
 0–100, combined with fixed weights into a single score out of 100, so a
